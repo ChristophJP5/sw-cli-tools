@@ -1,7 +1,7 @@
 {
     "_readme": [
         "This file locks the dependencies of your project to a known state",
-        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#composer-lock-the-lock-file",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
     "content-hash": "4bb7d30e169a400e9dd5e86bdfebac8f",
@@ -615,7 +615,7 @@
                 "MIT"
             ],
             "description": "Read plugin metadata for shopware plugins",
-            "time": "2017-02-08 08:16:48"
+            "time": "2017-02-08T08:16:48+00:00"
         },
         {
             "name": "symfony/config",
@@ -793,16 +793,16 @@
         },
         {
             "name": "symfony/dependency-injection",
-            "version": "v2.8.17",
+            "version": "v2.8.50",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/dependency-injection.git",
-                "reference": "1dfbf6a9e30113a9c4e482ab056e969c70c37a19"
+                "reference": "c306198fee8f872a8f5f031e6e4f6f83086992d8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/dependency-injection/zipball/1dfbf6a9e30113a9c4e482ab056e969c70c37a19",
-                "reference": "1dfbf6a9e30113a9c4e482ab056e969c70c37a19",
+                "url": "https://api.github.com/repos/symfony/dependency-injection/zipball/c306198fee8f872a8f5f031e6e4f6f83086992d8",
+                "reference": "c306198fee8f872a8f5f031e6e4f6f83086992d8",
                 "shasum": ""
             },
             "require": {
@@ -852,7 +852,10 @@
             ],
             "description": "Symfony DependencyInjection Component",
             "homepage": "https://symfony.com",
-            "time": "2017-01-27T23:54:58+00:00"
+            "support": {
+                "source": "https://github.com/symfony/dependency-injection/tree/v2.8.50"
+            },
+            "time": "2019-04-16T11:33:46+00:00"
         },
         {
             "name": "symfony/filesystem",
@@ -2497,8 +2500,8 @@
     "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {
-        "shopwarelabs/plugin-info": 20,
-        "phpunit/phpunit": 0
+        "phpunit/phpunit": 0,
+        "shopwarelabs/plugin-info": 20
     },
     "prefer-stable": false,
     "prefer-lowest": false,
@@ -2511,5 +2514,6 @@
     },
     "platform-overrides": {
         "php": "5.5"
-    }
+    },
+    "plugin-api-version": "2.9.0"
 }
